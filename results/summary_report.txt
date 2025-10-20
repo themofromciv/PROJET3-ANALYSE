@@ -1,0 +1,57 @@
+RAPPORT DE SYNTHÈSE - OPTIMISATION D'INVESTISSEMENT
+============================================================
+
+DATASET: data_test
+------------------------------
+Nombre d'actions: 5
+Fichier: C:\Users\Mo\Desktop\new projet\PROJET 3\data\data_test.csv
+
+Force brute:
+  - Temps: 0.0003s
+  - Profit: 1,190€
+  - Coût: 10,000€
+  - Actions sélectionnées: 5
+
+Optimisé (DP):
+  - Temps: 0.8586s
+  - Profit: 1,190€
+  - Coût: 10,000€
+  - Actions sélectionnées: 5
+
+
+DATASET: dataset1_Python_P3
+------------------------------
+Nombre d'actions: 19
+Fichier: C:\Users\Mo\Desktop\new projet\PROJET 3\data\dataset1_Python_P3.csv
+
+Force brute:
+  - Temps: 1.0035s
+  - Profit: 196,611€
+  - Coût: 498,760€
+  - Actions sélectionnées: 1
+
+Optimisé (DP):
+  - Temps: 2.0691s
+  - Profit: 196,611€
+  - Coût: 498,760€
+  - Actions sélectionnées: 1
+
+
+DATASET: dataset2_Python_P3
+------------------------------
+Nombre d'actions: 19
+Fichier: C:\Users\Mo\Desktop\new projet\PROJET 3\data\dataset2_Python_P3.csv
+
+Force brute:
+  - Temps: 0.8823s
+  - Profit: 99,980€
+  - Coût: 500,000€
+  - Actions sélectionnées: 10
+
+Optimisé (DP):
+  - Temps: 1.8420s
+  - Profit: 99,980€
+  - Coût: 500,000€
+  - Actions sélectionnées: 10
+
+

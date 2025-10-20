@@ -1,0 +1,16 @@
+COMPARAISON DES ALGORITHMES D'OPTIMISATION D'INVESTISSEMENT
+======================================================================
+
+Dataset         | Algorithme      | Temps (s)  | Profit (€)      | Coût (€)        | Actions 
+------------------------------------------------------------------------------------------
+data_test       | Force brute     | 0.0003     | 1,190           | 10,000          | 5       
+data_test       | Optimisé (DP)   | 0.8586     | 1,190           | 10,000          | 5       
+dataset1_Python_P3 | Force brute     | 1.0035     | 196,611         | 498,760         | 1       
+dataset1_Python_P3 | Optimisé (DP)   | 2.0691     | 196,611         | 498,760         | 1       
+dataset2_Python_P3 | Force brute     | 0.8823     | 99,980          | 500,000         | 10      
+dataset2_Python_P3 | Optimisé (DP)   | 1.8420     | 99,980          | 500,000         | 10      
+
+======================================================================
+ANALYSE:
+- Force brute: Garantit la solution optimale mais limitée aux petits datasets
+- Optimisé (DP): Efficace pour tous les datasets, garantit aussi l'optimalité
